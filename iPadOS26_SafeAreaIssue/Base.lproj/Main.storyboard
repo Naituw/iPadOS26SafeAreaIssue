@@ -1,0 +1,103 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<document type="com.apple.InterfaceBuilder3.CocoaTouch.Storyboard.XIB" version="3.0" toolsVersion="24127" targetRuntime="iOS.CocoaTouch" propertyAccessControl="none" useAutolayout="YES" useTraitCollections="YES" useSafeAreas="YES" colorMatched="YES" initialViewController="1D6-Hq-hJs">
+    <device id="retina6_12" orientation="portrait" appearance="light"/>
+    <dependencies>
+        <plugIn identifier="com.apple.InterfaceBuilder.IBCocoaTouchPlugin" version="24063"/>
+        <capability name="Safe area layout guides" minToolsVersion="9.0"/>
+        <capability name="System colors in document resources" minToolsVersion="11.0"/>
+        <capability name="documents saved in the Xcode 8 format" minToolsVersion="8.0"/>
+    </dependencies>
+    <scenes>
+        <!--Show Status Bar-->
+        <scene sceneID="c2J-Tm-ySd">
+            <objects>
+                <viewController id="w9Z-zb-fae" customClass="ShowStatusBarViewController" customModule="iPadOS26_SafeAreaIssue" customModuleProvider="target" sceneMemberID="viewController">
+                    <view key="view" contentMode="scaleToFill" id="AVy-38-ejB">
+                        <rect key="frame" x="0.0" y="0.0" width="393" height="852"/>
+                        <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
+                        <viewLayoutGuide key="safeArea" id="jk1-wf-zDl"/>
+                        <color key="backgroundColor" systemColor="systemBackgroundColor"/>
+                    </view>
+                    <tabBarItem key="tabBarItem" title="Show Status Bar" id="iQj-c4-fNu"/>
+                    <navigationItem key="navigationItem" id="7Fv-Wi-Gcu"/>
+                </viewController>
+                <placeholder placeholderIdentifier="IBFirstResponder" id="z60-tw-8G0" userLabel="First Responder" customClass="UIResponder" sceneMemberID="firstResponder"/>
+            </objects>
+            <point key="canvasLocation" x="1885" y="92"/>
+        </scene>
+        <!--Show Status Bar-->
+        <scene sceneID="Pwp-UY-WaW">
+            <objects>
+                <navigationController id="srf-Z5-rBX" sceneMemberID="viewController">
+                    <tabBarItem key="tabBarItem" title="Show Status Bar" id="dGG-A5-wjr"/>
+                    <navigationBar key="navigationBar" contentMode="scaleToFill" id="54l-8f-fEA">
+                        <rect key="frame" x="0.0" y="118" width="393" height="54"/>
+                        <autoresizingMask key="autoresizingMask"/>
+                    </navigationBar>
+                    <connections>
+                        <segue destination="w9Z-zb-fae" kind="relationship" relationship="rootViewController" id="aWg-TZ-JMT"/>
+                    </connections>
+                </navigationController>
+                <placeholder placeholderIdentifier="IBFirstResponder" id="cC5-on-iCq" userLabel="First Responder" customClass="UIResponder" sceneMemberID="firstResponder"/>
+            </objects>
+            <point key="canvasLocation" x="1129" y="92"/>
+        </scene>
+        <!--Hide Status Bar-->
+        <scene sceneID="HTi-hf-9cI">
+            <objects>
+                <navigationController id="iCH-NG-y6I" sceneMemberID="viewController">
+                    <tabBarItem key="tabBarItem" title="Hide Status Bar" id="A3B-da-0FM"/>
+                    <navigationBar key="navigationBar" contentMode="scaleToFill" id="icU-sA-nHT">
+                        <rect key="frame" x="0.0" y="118" width="393" height="54"/>
+                        <autoresizingMask key="autoresizingMask"/>
+                    </navigationBar>
+                    <connections>
+                        <segue destination="ww1-FG-QaI" kind="relationship" relationship="rootViewController" id="egz-bZ-a44"/>
+                    </connections>
+                </navigationController>
+                <placeholder placeholderIdentifier="IBFirstResponder" id="5op-IP-wk0" userLabel="First Responder" customClass="UIResponder" sceneMemberID="firstResponder"/>
+            </objects>
+            <point key="canvasLocation" x="1127" y="-616"/>
+        </scene>
+        <!--Hide Status Bar-->
+        <scene sceneID="WDA-px-iWG">
+            <objects>
+                <viewController title="Hide Status Bar" id="ww1-FG-QaI" customClass="HideStatusBarViewController" customModule="iPadOS26_SafeAreaIssue" customModuleProvider="target" sceneMemberID="viewController">
+                    <view key="view" contentMode="scaleToFill" id="n58-Ma-P8n">
+                        <rect key="frame" x="0.0" y="0.0" width="393" height="852"/>
+                        <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
+                        <viewLayoutGuide key="safeArea" id="zpR-Lp-i6d"/>
+                        <color key="backgroundColor" systemColor="systemBackgroundColor"/>
+                    </view>
+                    <tabBarItem key="tabBarItem" title="Hide Status Bar" id="4j7-4u-7Nt"/>
+                    <navigationItem key="navigationItem" id="dtX-pI-Fdw"/>
+                </viewController>
+                <placeholder placeholderIdentifier="IBFirstResponder" id="Nyj-Tm-Ur4" userLabel="First Responder" customClass="UIResponder" sceneMemberID="firstResponder"/>
+            </objects>
+            <point key="canvasLocation" x="1885" y="-616"/>
+        </scene>
+        <!--Tab Bar Controller-->
+        <scene sceneID="COk-1Q-5sL">
+            <objects>
+                <tabBarController id="1D6-Hq-hJs" sceneMemberID="viewController">
+                    <tabBar key="tabBar" contentMode="scaleToFill" insetsLayoutMarginsFromSafeArea="NO" id="7YG-li-anf">
+                        <rect key="frame" x="0.0" y="0.0" width="393" height="49"/>
+                        <autoresizingMask key="autoresizingMask"/>
+                        <color key="backgroundColor" white="0.0" alpha="0.0" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                    </tabBar>
+                    <connections>
+                        <segue destination="iCH-NG-y6I" kind="relationship" relationship="viewControllers" id="nYg-pr-nqM"/>
+                        <segue destination="srf-Z5-rBX" kind="relationship" relationship="viewControllers" id="ghM-Xn-LEJ"/>
+                    </connections>
+                </tabBarController>
+                <placeholder placeholderIdentifier="IBFirstResponder" id="hpJ-kj-kmX" userLabel="First Responder" customClass="UIResponder" sceneMemberID="firstResponder"/>
+            </objects>
+            <point key="canvasLocation" x="305" y="-209"/>
+        </scene>
+    </scenes>
+    <resources>
+        <systemColor name="systemBackgroundColor">
+            <color white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+        </systemColor>
+    </resources>
+</document>
